@@ -1,0 +1,17 @@
+Daniel, aquí están los detalles específicos del proyecto mencionados en clase:
+Contenido base (Manual)
+Conseguir un manual de maquinaria, piezas o procesos de una empresa u oficina
+Tamaño recomendado: entre 30 y 50 páginas (no más de 10 hojas es muy poco)
+Convertir ese manual en una base de datos vectorial
+Funcionalidades requeridas
+Entrada de voz: Un modelo escucha al operario, interpreta la solicitud verbal y busca en la base vectorial
+Entrada visual: Capturar frames del video/imagen que muestre el operario, compararlos con las imágenes del manual en la base vectorial
+Respuesta: Mostrar la imagen relevante del manual, problemas y soluciones, y expresarlo también verbalmente
+Requisitos técnicos
+Para trocear el manual se requiere GPU; para comparar texto, RAM es suficiente
+Quienes no tengan GPU pueden usar el servidor de la oficina del profesor (dejarlo disponible para pruebas)
+Usar modelos pequeños si no hay suficiente poder de cómputo; se sugiere Qwen 2.5 como modelo más capaz si se necesita más precisión
+La demostración práctica debe mostrar algo lo más cercano posible a las imágenes del manual
+Formato del proyecto
+Puede hacerse en grupo, pero sin exagerar el tamaño del equipo
+La semana siguiente se integrará audio, imagen y video completo para completar el módulo
