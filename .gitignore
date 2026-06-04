@@ -1,3 +1,5 @@
-./proyecto/db_multimodal_manual/*
-./proyecto/imagenes_extraidas/*
-./proyecto/manuales/*
+proyecto/db_multimodal_manual/
+proyecto/manuales/
+proyecto/imagenes_extraidas/
+db_multimodal_s3/
+bd_semana2/
